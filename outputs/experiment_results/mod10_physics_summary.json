@@ -1,0 +1,394 @@
+{
+  "module": "Module 10 - Physics and Statistical Analysis",
+  "dataset_records_total": 42998,
+  "clean_sersic_records": 41988,
+  "excluded_flagged_or_sentinel": 1010,
+  "sersic_bn_constants": {
+    "0.5": 0.693147,
+    "1.0": 1.678347,
+    "2.0": 3.672061,
+    "4.0": 7.669249
+  },
+  "sersic_g_vs_i": {
+    "spearman_ng_ni": {
+      "method": "spearman",
+      "n": 41988,
+      "estimate": 0.9114,
+      "p_value": 0.0,
+      "ci_low": 0.9063,
+      "ci_high": 0.9209
+    },
+    "pearson_log_ng_ni": {
+      "method": "pearson",
+      "n": 41988,
+      "estimate": 0.9014,
+      "p_value": 0.0,
+      "ci_low": 0.897,
+      "ci_high": 0.9162
+    },
+    "delta_n_median": 0.0548,
+    "delta_n_mean": 0.1076,
+    "delta_n_iqr": 0.1649,
+    "abs_delta_n_median": 0.0954,
+    "i_vs_g_group_test": {
+      "group_a": "sersic_n_i",
+      "group_b": "sersic_n_g",
+      "n_a": 41988,
+      "n_b": 41988,
+      "median_a": 0.9185,
+      "median_a_ci95": [
+        0.9129,
+        0.9253
+      ],
+      "median_b": 0.8007,
+      "median_b_ci95": [
+        0.7945,
+        0.8075
+      ],
+      "median_diff_a_minus_b": 0.1178,
+      "mannwhitney_u": 987717029.0,
+      "mannwhitney_p": 6.861e-201,
+      "rank_biserial_r": -0.1205,
+      "ks_statistic": 0.1145,
+      "ks_p": 2.312e-240
+    }
+  },
+  "simulation_comparisons": {
+    "sersic_n_i_kw": {
+      "groups": [
+        "Illustris-1",
+        "TNG100-1",
+        "TNG50-1"
+      ],
+      "n_per_group": {
+        "Illustris-1": 25143,
+        "TNG100-1": 15168,
+        "TNG50-1": 1677
+      },
+      "medians": {
+        "Illustris-1": 0.7142,
+        "TNG100-1": 1.5119,
+        "TNG50-1": 2.1283
+      },
+      "iqrs": {
+        "Illustris-1": 0.422,
+        "TNG100-1": 1.2127,
+        "TNG50-1": 1.9298
+      },
+      "kruskal_H": 17046.08,
+      "p_value": 0.0,
+      "epsilon_squared": 0.406
+    },
+    "abs_delta_n_kw": {
+      "groups": [
+        "Illustris-1",
+        "TNG100-1",
+        "TNG50-1"
+      ],
+      "n_per_group": {
+        "Illustris-1": 25143,
+        "TNG100-1": 15168,
+        "TNG50-1": 1677
+      },
+      "medians": {
+        "Illustris-1": 0.07,
+        "TNG100-1": 0.1665,
+        "TNG50-1": 0.4138
+      },
+      "iqrs": {
+        "Illustris-1": 0.0993,
+        "TNG100-1": 0.3304,
+        "TNG50-1": 0.8406
+      },
+      "kruskal_H": 6277.73,
+      "p_value": 0.0,
+      "epsilon_squared": 0.1495
+    }
+  },
+  "sn_vs_abs_delta_n": {
+    "sn_i": {
+      "method": "spearman",
+      "n": 41988,
+      "estimate": -0.0801,
+      "p_value": 9.433e-61,
+      "ci_low": -0.112,
+      "ci_high": -0.0764
+    },
+    "sn_g": {
+      "method": "spearman",
+      "n": 41988,
+      "estimate": -0.0537,
+      "p_value": 3.272e-28,
+      "ci_low": -0.0874,
+      "ci_high": -0.0504
+    }
+  },
+  "visual_vs_structural_similarity": {
+    "colour": {
+      "vs_abs_dlog_ni_spearman": {
+        "method": "spearman",
+        "n": 8000,
+        "estimate": -0.1604,
+        "p_value": 3.095e-47,
+        "ci_low": -0.1813,
+        "ci_high": -0.1379
+      },
+      "vs_abs_dlog_ng_spearman": {
+        "method": "spearman",
+        "n": 8000,
+        "estimate": -0.2092,
+        "p_value": 7.941e-80,
+        "ci_low": -0.2293,
+        "ci_high": -0.1887
+      },
+      "vs_abs_dn_i_spearman": {
+        "method": "spearman",
+        "n": 8000,
+        "estimate": -0.2245,
+        "p_value": 5.639e-92,
+        "ci_low": -0.2469,
+        "ci_high": -0.203
+      }
+    },
+    "hog": {
+      "vs_abs_dlog_ni_spearman": {
+        "method": "spearman",
+        "n": 8000,
+        "estimate": -0.0774,
+        "p_value": 4.057e-12,
+        "ci_low": -0.0988,
+        "ci_high": -0.0566
+      },
+      "vs_abs_dlog_ng_spearman": {
+        "method": "spearman",
+        "n": 8000,
+        "estimate": -0.078,
+        "p_value": 2.774e-12,
+        "ci_low": -0.0989,
+        "ci_high": -0.0557
+      },
+      "vs_abs_dn_i_spearman": {
+        "method": "spearman",
+        "n": 8000,
+        "estimate": -0.0676,
+        "p_value": 1.433e-09,
+        "ci_low": -0.089,
+        "ci_high": -0.0463
+      }
+    },
+    "cnn": {
+      "vs_abs_dlog_ni_spearman": {
+        "method": "spearman",
+        "n": 8000,
+        "estimate": -0.145,
+        "p_value": 8.029e-39,
+        "ci_low": -0.1669,
+        "ci_high": -0.1247
+      },
+      "vs_abs_dlog_ng_spearman": {
+        "method": "spearman",
+        "n": 8000,
+        "estimate": -0.1862,
+        "p_value": 2.448e-63,
+        "ci_low": -0.2058,
+        "ci_high": -0.1645
+      },
+      "vs_abs_dn_i_spearman": {
+        "method": "spearman",
+        "n": 8000,
+        "estimate": -0.1687,
+        "p_value": 3.839e-52,
+        "ci_low": -0.1886,
+        "ci_high": -0.149
+      }
+    }
+  },
+  "gsds_physics": {
+    "n_clean": 1452,
+    "correlations": {
+      "gsds_pool_vs_abs_delta_n": {
+        "method": "spearman",
+        "n": 1452,
+        "estimate": -0.0339,
+        "p_value": 0.1962,
+        "ci_low": -0.0825,
+        "ci_high": 0.0269
+      },
+      "gsds_pool_vs_sersic_n_i": {
+        "method": "spearman",
+        "n": 1452,
+        "estimate": -0.2262,
+        "p_value": 2.63e-18,
+        "ci_low": -0.274,
+        "ci_high": -0.1787
+      },
+      "gsds_pool_vs_sersic_n_g": {
+        "method": "spearman",
+        "n": 1452,
+        "estimate": -0.2199,
+        "p_value": 2.359e-17,
+        "ci_low": -0.267,
+        "ci_high": -0.1729
+      },
+      "gsds_pool_vs_sn_i": {
+        "method": "spearman",
+        "n": 1452,
+        "estimate": -0.0006,
+        "p_value": 0.9808,
+        "ci_low": -0.0551,
+        "ci_high": 0.0547
+      },
+      "gsds_pool_vs_sn_g": {
+        "method": "spearman",
+        "n": 1452,
+        "estimate": 0.1034,
+        "p_value": 7.908e-05,
+        "ci_low": 0.0501,
+        "ci_high": 0.1566
+      },
+      "gsds_union_vs_abs_delta_n": {
+        "method": "spearman",
+        "n": 1452,
+        "estimate": 0.0482,
+        "p_value": 0.06619,
+        "ci_low": -0.0053,
+        "ci_high": 0.0957
+      },
+      "gsds_union_vs_sersic_n_i": {
+        "method": "spearman",
+        "n": 1452,
+        "estimate": -0.0192,
+        "p_value": 0.4654,
+        "ci_low": -0.0701,
+        "ci_high": 0.0298
+      }
+    },
+    "disk_vs_bulge_gsds_pool": {
+      "group_a": "Disk-like (n_i<1.5)",
+      "group_b": "Bulge-like (n_i\u22652.5)",
+      "n_a": 1117,
+      "n_b": 148,
+      "median_a": 0.7618,
+      "median_a_ci95": [
+        0.7485,
+        0.7717
+      ],
+      "median_b": 0.6233,
+      "median_b_ci95": [
+        0.5811,
+        0.6612
+      ],
+      "median_diff_a_minus_b": 0.1385,
+      "mannwhitney_u": 113055.0,
+      "mannwhitney_p": 3.376e-13,
+      "rank_biserial_r": -0.3677,
+      "ks_statistic": 0.2905,
+      "ks_p": 2.986e-10
+    },
+    "simulation_gsds_pool_kw": {
+      "groups": [
+        "Illustris-1",
+        "TNG100-1",
+        "TNG50-1"
+      ],
+      "n_per_group": {
+        "Illustris-1": 873,
+        "TNG100-1": 524,
+        "TNG50-1": 55
+      },
+      "medians": {
+        "Illustris-1": 0.7574,
+        "TNG100-1": 0.7063,
+        "TNG50-1": 0.6921
+      },
+      "iqrs": {
+        "Illustris-1": 0.2263,
+        "TNG100-1": 0.2754,
+        "TNG50-1": 0.1725
+      },
+      "kruskal_H": 27.18,
+      "p_value": 1.25e-06,
+      "epsilon_squared": 0.0174
+    }
+  },
+  "fdr_hypothesis_table": [
+    {
+      "test": "n_g vs n_i (Spearman)",
+      "raw_p": 0.0,
+      "fdr_q": 0.0,
+      "significant_0_05": true
+    },
+    {
+      "test": "S/N_i vs |\u0394n|",
+      "raw_p": 9.433e-61,
+      "fdr_q": 3.459e-60,
+      "significant_0_05": true
+    },
+    {
+      "test": "S/N_g vs |\u0394n|",
+      "raw_p": 3.272e-28,
+      "fdr_q": 5.999e-28,
+      "significant_0_05": true
+    },
+    {
+      "test": "Simulation effect on n_i",
+      "raw_p": 0.0,
+      "fdr_q": 0.0,
+      "significant_0_05": true
+    },
+    {
+      "test": "Colour sim vs |\u0394log n_i|",
+      "raw_p": 3.095e-47,
+      "fdr_q": 8.511e-47,
+      "significant_0_05": true
+    },
+    {
+      "test": "HOG sim vs |\u0394log n_i|",
+      "raw_p": 4.057e-12,
+      "fdr_q": 4.959e-12,
+      "significant_0_05": true
+    },
+    {
+      "test": "CNN sim vs |\u0394log n_i|",
+      "raw_p": 8.029e-39,
+      "fdr_q": 1.766e-38,
+      "significant_0_05": true
+    },
+    {
+      "test": "GSDS(pool) vs |\u0394n|",
+      "raw_p": 0.1962,
+      "fdr_q": 0.2158,
+      "significant_0_05": false
+    },
+    {
+      "test": "GSDS(pool) vs n_i",
+      "raw_p": 2.63e-18,
+      "fdr_q": 4.133e-18,
+      "significant_0_05": true
+    },
+    {
+      "test": "GSDS(pool) vs S/N_i",
+      "raw_p": 0.9808,
+      "fdr_q": 0.9808,
+      "significant_0_05": false
+    },
+    {
+      "test": "GSDS(pool): Disk vs Bulge",
+      "raw_p": 3.376e-13,
+      "fdr_q": 4.642e-13,
+      "significant_0_05": true
+    }
+  ],
+  "limitations": [
+    "Only verified metadata columns from HITS-AIN/IllustrisTNG_SKIRT_SDSS were analyzed (no fabricated redshift, mass, age, or SFR).",
+    "Synthetic SDSS cutouts use per-galaxy intensity scaling and 128\u00d7128 resolution, which influence both CNN/HOG features and apparent morphology.",
+    "204 sentinel -99.0 rows and non-zero flag_sersic_* rows were excluded from clean physics correlations while remaining preserved in metadata.csv.",
+    "Correlation between visual similarity and S\u00e9rsic difference does not prove causation."
+  ],
+  "plots": {
+    "sersic_profiles_theory": "outputs/figures/mod10_sersic_profiles_theory.png",
+    "sersic_g_vs_i_analysis": "outputs/figures/mod10_sersic_g_vs_i_analysis.png",
+    "visual_vs_structural_similarity": "outputs/figures/mod10_visual_vs_structural_similarity.png",
+    "gsds_physics_correlations": "outputs/figures/mod10_gsds_physics_correlations.png"
+  }
+}

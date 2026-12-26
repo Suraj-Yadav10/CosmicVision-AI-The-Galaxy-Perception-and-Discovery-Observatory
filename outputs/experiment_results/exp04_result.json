@@ -1,0 +1,92 @@
+{
+  "experiment_id": "exp04",
+  "title": "GSDS Association with |n_i \u2212 n_g| vs. Absolute S\u00e9rsic Index",
+  "research_question": "Are high GSDS values associated with large differences between g-band and i-band S\u00e9rsic indices (|n_i \u2212 n_g|)?",
+  "hypothesis": "Galaxies with stronger band-dependent structural differences (|n_i \u2212 n_g|) exhibit higher cross-representation GSDS.",
+  "methodology": "Split clean GSDS atlas galaxies (n=1,452) into quartiles by shared-pool GSDS and compared |n_i \u2212 n_g| and sersic_n_i (Q4 vs. Q1 Mann-Whitney U + Spearman correlations).",
+  "variables": {
+    "independent": "GSDS quartile (Q1\u2013Q4), continuous GSDS",
+    "dependent": "|n_i \u2212 n_g|, sersic_n_i"
+  },
+  "results": {
+    "pool_gsds_vs_abs_delta_n": {
+      "method": "spearman",
+      "n": 1452,
+      "estimate": -0.0339,
+      "p_value": 0.1962,
+      "ci_low": -0.0825,
+      "ci_high": 0.0269
+    },
+    "union_gsds_vs_abs_delta_n": {
+      "method": "spearman",
+      "n": 1452,
+      "estimate": 0.0482,
+      "p_value": 0.06619,
+      "ci_low": -0.0053,
+      "ci_high": 0.0957
+    },
+    "pool_gsds_vs_sersic_n_i": {
+      "method": "spearman",
+      "n": 1452,
+      "estimate": -0.2262,
+      "p_value": 2.63e-18,
+      "ci_low": -0.274,
+      "ci_high": -0.1787
+    },
+    "q4_vs_q1_abs_delta_n": {
+      "group_a": "Q4 High GSDS",
+      "group_b": "Q1 Low GSDS",
+      "n_a": 363,
+      "n_b": 363,
+      "median_a": 0.0937,
+      "median_a_ci95": [
+        0.0835,
+        0.1071
+      ],
+      "median_b": 0.0997,
+      "median_b_ci95": [
+        0.0841,
+        0.1148
+      ],
+      "median_diff_a_minus_b": -0.006,
+      "mannwhitney_u": 64177.0,
+      "mannwhitney_p": 0.5457,
+      "rank_biserial_r": 0.0259,
+      "ks_statistic": 0.0496,
+      "ks_p": 0.7643
+    },
+    "q4_vs_q1_sersic_n_i": {
+      "group_a": "Q4 High GSDS",
+      "group_b": "Q1 Low GSDS",
+      "n_a": 363,
+      "n_b": 363,
+      "median_a": 0.8185,
+      "median_a_ci95": [
+        0.7891,
+        0.8711
+      ],
+      "median_b": 1.2555,
+      "median_b_ci95": [
+        1.1683,
+        1.351
+      ],
+      "median_diff_a_minus_b": -0.437,
+      "mannwhitney_u": 42528.0,
+      "mannwhitney_p": 1.381e-16,
+      "rank_biserial_r": 0.3545,
+      "ks_statistic": 0.3058,
+      "ks_p": 2.201e-15
+    }
+  },
+  "limitations": [
+    "Analysis covers 1,452 clean galaxies from the Module 7 atlas sample.",
+    "Band difference |n_i \u2212 n_g| is correlated with fitting uncertainty at low S/N."
+  ],
+  "conclusion": "Hypothesis NOT strongly supported for |n_i \u2212 n_g|: shared-pool GSDS shows no significant monotonic link with |n_i \u2212 n_g| (\u03c1=-0.0339, p=1.96e-01; Q4 vs Q1 median diff=-0.0060, p=5.46e-01). In contrast, GSDS correlates strongly and negatively with absolute sersic_n_i (\u03c1=-0.2262, p=2.63e-18; Q4 vs Q1 p=1.38e-16): disagreement is driven far more by disk-like vs. bulge-like morphology than by band-to-band S\u00e9rsic mismatch.",
+  "csv_files": [
+    "outputs/experiment_results/exp04_gsds_quartiles.csv"
+  ],
+  "figure_files": [
+    "outputs/figures/exp04_gsds_quartiles_physics.png"
+  ]
+}

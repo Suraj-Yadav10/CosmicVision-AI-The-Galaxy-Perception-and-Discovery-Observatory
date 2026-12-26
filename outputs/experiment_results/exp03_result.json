@@ -1,0 +1,126 @@
+{
+  "experiment_id": "exp03",
+  "title": "Visual Similarity vs. Structural Similarity (Same- vs. Cross-Simulation)",
+  "research_question": "Does higher visual cosine similarity correspond to smaller structural S\u00e9rsic distance |\u0394log10(n_i)|, both within and across simulations?",
+  "hypothesis": "Cosine similarity correlates negatively with |\u0394log10(n_i)| (visually similar pairs have closer S\u00e9rsic indices), with stronger coupling inside the same simulation.",
+  "methodology": "Sampled 9,999 clean unflagged galaxy pairs, computed exact cosine similarity for Colour, HOG, and CNN, and measured Spearman correlation with |\u0394log10(n_i)| split by same vs. cross simulation.",
+  "variables": {
+    "independent": "Visual cosine similarity, simulation match",
+    "dependent": "|\u0394log10(n_i)|, |\u0394log10(n_g)|"
+  },
+  "results": {
+    "colour": {
+      "all_dlog_ni": {
+        "method": "spearman",
+        "n": 9999,
+        "estimate": -0.1602,
+        "p_value": 1.892e-58,
+        "ci_low": -0.18,
+        "ci_high": -0.1395
+      },
+      "all_dlog_ng": {
+        "method": "spearman",
+        "n": 9999,
+        "estimate": -0.2028,
+        "p_value": 2.637e-93,
+        "ci_low": -0.2232,
+        "ci_high": -0.1838
+      },
+      "same_sim": {
+        "method": "spearman",
+        "n": 4813,
+        "estimate": -0.1395,
+        "p_value": 2.385e-22,
+        "ci_low": -0.1663,
+        "ci_high": -0.1125
+      },
+      "cross_sim": {
+        "method": "spearman",
+        "n": 5186,
+        "estimate": -0.1119,
+        "p_value": 6.417e-16,
+        "ci_low": -0.1367,
+        "ci_high": -0.0842
+      }
+    },
+    "hog": {
+      "all_dlog_ni": {
+        "method": "spearman",
+        "n": 9999,
+        "estimate": -0.0728,
+        "p_value": 3.132e-13,
+        "ci_low": -0.0917,
+        "ci_high": -0.0527
+      },
+      "all_dlog_ng": {
+        "method": "spearman",
+        "n": 9999,
+        "estimate": -0.0893,
+        "p_value": 3.652e-19,
+        "ci_low": -0.1084,
+        "ci_high": -0.0704
+      },
+      "same_sim": {
+        "method": "spearman",
+        "n": 4813,
+        "estimate": -0.0367,
+        "p_value": 0.01091,
+        "ci_low": -0.064,
+        "ci_high": -0.0073
+      },
+      "cross_sim": {
+        "method": "spearman",
+        "n": 5186,
+        "estimate": -0.0831,
+        "p_value": 2.061e-09,
+        "ci_low": -0.1098,
+        "ci_high": -0.0589
+      }
+    },
+    "cnn": {
+      "all_dlog_ni": {
+        "method": "spearman",
+        "n": 9999,
+        "estimate": -0.1713,
+        "p_value": 1.034e-66,
+        "ci_low": -0.1899,
+        "ci_high": -0.1512
+      },
+      "all_dlog_ng": {
+        "method": "spearman",
+        "n": 9999,
+        "estimate": -0.2013,
+        "p_value": 5.751e-92,
+        "ci_low": -0.2206,
+        "ci_high": -0.1845
+      },
+      "same_sim": {
+        "method": "spearman",
+        "n": 4813,
+        "estimate": -0.1507,
+        "p_value": 7.501e-26,
+        "ci_low": -0.18,
+        "ci_high": -0.1253
+      },
+      "cross_sim": {
+        "method": "spearman",
+        "n": 5186,
+        "estimate": -0.1496,
+        "p_value": 2.381e-27,
+        "ci_low": -0.1735,
+        "ci_high": -0.1223
+      }
+    }
+  },
+  "limitations": [
+    "Random pairs are mostly dissimilar; top-K local correlation may differ.",
+    "Does not control for galaxy inclination or position angle."
+  ],
+  "conclusion": "All three methods show statistically significant negative correlations with |\u0394log10(n_i)| (Colour \u03c1=-0.160, CNN \u03c1=-0.171, HOG \u03c1=-0.073), indicating modest but real coupling between visual similarity and S\u00e9rsic concentration.",
+  "csv_files": [
+    "outputs/experiment_results/exp03_correlations.csv"
+  ],
+  "figure_files": [
+    "outputs/figures/exp03_visual_vs_structural.png"
+  ]
+}

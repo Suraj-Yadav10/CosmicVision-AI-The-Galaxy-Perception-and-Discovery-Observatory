@@ -1,0 +1,67 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Large datasets and cached artifacts (do not commit raw dataset files)
+data/raw/*
+data/processed/*
+data/cache/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/cache/.gitkeep
+
+# Cached metadata generated locally (keep directory tracked)
+data/metadata/*.csv
+data/metadata/*.parquet
+data/metadata/*.json
+!data/metadata/.gitkeep
+
+# Cached feature arrays (re-generated locally)
+features/colour/*.npy
+features/colour/*.npz
+features/hog/*.npy
+features/hog/*.npz
+features/cnn/*.npy
+features/cnn/*.npz
+*.parquet
+*.arrow
+*.h5
+*.hdf5
+
+# Logs and temporary outputs
+outputs/logs/*
+outputs/exports/similarity_search_*.csv
+!outputs/logs/.gitkeep
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Packaging
+build/
+dist/
+*.egg-info/

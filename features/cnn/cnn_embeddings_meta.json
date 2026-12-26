@@ -1,0 +1,33 @@
+{
+  "module": "Module 5 - CNN Feature Extraction (ResNet18 CPU)",
+  "feature_file": "features/cnn/cnn_embeddings.npy",
+  "params": {
+    "model": "resnet18",
+    "weights": "ResNet18_Weights.DEFAULT",
+    "layer": "global_avg_pool (fc replaced by Identity)",
+    "embedding_dim": 512,
+    "image_size": 128,
+    "preprocessing": "RGB -> ImageNet mean/std normalization",
+    "normalization": "row_l2",
+    "device": "cpu"
+  },
+  "batch_size_used": 16,
+  "elapsed_seconds": 363.88,
+  "peak_process_rss_mb": 664.96,
+  "validation": {
+    "shape": [
+      42998,
+      512
+    ],
+    "dtype": "float32",
+    "file_size_mb": 83.98,
+    "non_finite_count": 0,
+    "zero_norm_rows": 0,
+    "min_value": 0.0,
+    "max_value": 0.552748,
+    "mean_l2_norm": 1.0,
+    "max_unit_norm_error": 1.8e-07,
+    "unit_norm_ok": true,
+    "sparsity_exact_zero_pct": 31.82
+  }
+}

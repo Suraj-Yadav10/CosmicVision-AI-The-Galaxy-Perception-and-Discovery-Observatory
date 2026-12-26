@@ -1,0 +1,57 @@
+{
+  "n_queries": 200,
+  "ks": [
+    10,
+    20,
+    50
+  ],
+  "self_exclusion_verified": true,
+  "monotonic_ranking_verified": true,
+  "mean_query_latency_ms": {
+    "colour": 4.18,
+    "hog": 23.43,
+    "cnn": 8.58
+  },
+  "overlap_fraction_mean": {
+    "10": {
+      "colour_vs_hog": 0.0035,
+      "colour_vs_cnn": 0.0105,
+      "hog_vs_cnn": 0.009,
+      "all_three": 0.0
+    },
+    "20": {
+      "colour_vs_hog": 0.006,
+      "colour_vs_cnn": 0.0158,
+      "hog_vs_cnn": 0.0148,
+      "all_three": 0.0015
+    },
+    "50": {
+      "colour_vs_hog": 0.0116,
+      "colour_vs_cnn": 0.0225,
+      "hog_vs_cnn": 0.0225,
+      "all_three": 0.0017
+    }
+  },
+  "jaccard_mean": {
+    "10": {
+      "colour_vs_hog": 0.0019,
+      "colour_vs_cnn": 0.0056,
+      "hog_vs_cnn": 0.0049
+    },
+    "20": {
+      "colour_vs_hog": 0.0031,
+      "colour_vs_cnn": 0.0083,
+      "hog_vs_cnn": 0.0079
+    },
+    "50": {
+      "colour_vs_hog": 0.006,
+      "colour_vs_cnn": 0.0116,
+      "hog_vs_cnn": 0.012
+    }
+  },
+  "peak_process_rss_mb": 727.0,
+  "plots": {
+    "nearest_neighbours_comparison": "outputs/figures/mod06_nearest_neighbours_comparison.png",
+    "neighbour_overlap_summary": "outputs/figures/mod06_neighbour_overlap_summary.png"
+  }
+}

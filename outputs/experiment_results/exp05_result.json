@@ -1,0 +1,110 @@
+{
+  "experiment_id": "exp05",
+  "title": "Effect of Image Downsampling on Similarity Rankings",
+  "research_question": "How strongly does degrading image resolution (128\u219264\u219232\u219216) alter similarity rankings across Colour, HOG, and ResNet18?",
+  "hypothesis": "Colour histograms remain the most robust under downsampling, while gradient-based HOG and texture-sensitive CNN rankings degrade substantially at 32\u00d732 and 16\u00d716.",
+  "methodology": "Downsampled 200 galaxies to {64,32,16} and resized back to 128\u00d7128 (constant extractor geometry), then measured mean Kendall tau-b and Top-10 overlap against native 128\u00d7128 rankings.",
+  "variables": {
+    "independent": "Effective resolution (128, 64, 32, 16), method",
+    "dependent": "Kendall tau-b, Top-10 retention"
+  },
+  "results": {
+    "rows": [
+      {
+        "resolution": 128,
+        "method": "colour",
+        "mean_kendall_tau_vs_128": 1.0,
+        "std_kendall_tau": 0.0,
+        "top_10_overlap_vs_128": 1.0
+      },
+      {
+        "resolution": 128,
+        "method": "hog",
+        "mean_kendall_tau_vs_128": 1.0,
+        "std_kendall_tau": 0.0,
+        "top_10_overlap_vs_128": 1.0
+      },
+      {
+        "resolution": 128,
+        "method": "cnn",
+        "mean_kendall_tau_vs_128": 1.0,
+        "std_kendall_tau": 0.0,
+        "top_10_overlap_vs_128": 1.0
+      },
+      {
+        "resolution": 64,
+        "method": "colour",
+        "mean_kendall_tau_vs_128": 0.9449,
+        "std_kendall_tau": 0.0339,
+        "top_10_overlap_vs_128": 0.874
+      },
+      {
+        "resolution": 64,
+        "method": "hog",
+        "mean_kendall_tau_vs_128": 0.8254,
+        "std_kendall_tau": 0.0554,
+        "top_10_overlap_vs_128": 0.6635
+      },
+      {
+        "resolution": 64,
+        "method": "cnn",
+        "mean_kendall_tau_vs_128": 0.8417,
+        "std_kendall_tau": 0.0747,
+        "top_10_overlap_vs_128": 0.7065
+      },
+      {
+        "resolution": 32,
+        "method": "colour",
+        "mean_kendall_tau_vs_128": 0.9129,
+        "std_kendall_tau": 0.047,
+        "top_10_overlap_vs_128": 0.814
+      },
+      {
+        "resolution": 32,
+        "method": "hog",
+        "mean_kendall_tau_vs_128": 0.7479,
+        "std_kendall_tau": 0.0846,
+        "top_10_overlap_vs_128": 0.5565
+      },
+      {
+        "resolution": 32,
+        "method": "cnn",
+        "mean_kendall_tau_vs_128": 0.6947,
+        "std_kendall_tau": 0.117,
+        "top_10_overlap_vs_128": 0.474
+      },
+      {
+        "resolution": 16,
+        "method": "colour",
+        "mean_kendall_tau_vs_128": 0.8392,
+        "std_kendall_tau": 0.0631,
+        "top_10_overlap_vs_128": 0.674
+      },
+      {
+        "resolution": 16,
+        "method": "hog",
+        "mean_kendall_tau_vs_128": 0.6606,
+        "std_kendall_tau": 0.1168,
+        "top_10_overlap_vs_128": 0.4355
+      },
+      {
+        "resolution": 16,
+        "method": "cnn",
+        "mean_kendall_tau_vs_128": 0.4814,
+        "std_kendall_tau": 0.1642,
+        "top_10_overlap_vs_128": 0.2615
+      }
+    ]
+  },
+  "limitations": [
+    "Evaluated on a 200-galaxy subset due to CPU ResNet18 re-extraction cost.",
+    "Bicubic upsampling back to 128\u00d7128 preserves extractor input size but introduces smoothing."
+  ],
+  "conclusion": "At 32\u00d732 effective resolution, rank preservation (\u03c4_b) is highest for Colour (0.913), followed by HOG (0.748) and CNN (0.695). Colour histograms are inherently global and least sensitive to spatial blur, whereas ResNet18 degrades fastest below 64\u00d764.",
+  "csv_files": [
+    "outputs/experiment_results/exp05_downsampling_metrics.csv"
+  ],
+  "figure_files": [
+    "outputs/figures/exp05_downsampling_robustness.png"
+  ]
+}

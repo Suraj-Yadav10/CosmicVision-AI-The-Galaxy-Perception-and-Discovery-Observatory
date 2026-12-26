@@ -1,0 +1,202 @@
+{
+  "module": "Module 7 - Galaxy Similarity Disagreement Atlas (GSDA)",
+  "synthetic_tests": {
+    "all_passed": true,
+    "identical_gsds": 0.0,
+    "two_same_one_reversed_gsds": 1.333333,
+    "random_perm_mean_gsds_100": 1.0077,
+    "partial_tie_gsds": 0.2222,
+    "constant_vector_flagged": true
+  },
+  "atlas": {
+    "n_galaxies_scored": 1500,
+    "top_k_union": 25,
+    "shared_pool_size": 500,
+    "seed": 42,
+    "elapsed_seconds": 57.39,
+    "peak_process_rss_mb": 773.1,
+    "gsds_scores_csv": "data/metadata/gsds_scores.csv",
+    "union_stats": {
+      "mean": 1.1939,
+      "std": 0.0263,
+      "min": 0.8273,
+      "median": 1.1964,
+      "max": 1.2526,
+      "mean_tau_matrix": [
+        [
+          1.0,
+          -0.3449,
+          -0.0791
+        ],
+        [
+          -0.3449,
+          1.0,
+          -0.1578
+        ],
+        [
+          -0.0791,
+          -0.1578,
+          1.0
+        ]
+      ],
+      "mean_tau_pairs": {
+        "colour_hog": -0.3449,
+        "colour_cnn": -0.0791,
+        "hog_cnn": -0.1578
+      }
+    },
+    "pool_stats": {
+      "mean": 0.7202,
+      "std": 0.1514,
+      "min": 0.4122,
+      "median": 0.7301,
+      "max": 1.0442,
+      "mean_tau_matrix": [
+        [
+          1.0,
+          0.2435,
+          0.3444
+        ],
+        [
+          0.2435,
+          1.0,
+          0.2515
+        ],
+        [
+          0.3444,
+          0.2515,
+          1.0
+        ]
+      ],
+      "mean_tau_pairs": {
+        "colour_hog": 0.2435,
+        "colour_cnn": 0.3444,
+        "hog_cnn": 0.2515
+      }
+    },
+    "mode_agreement_spearman": {
+      "rho": 0.1532,
+      "p_value": 2.445e-09
+    },
+    "sersic_diff_correlation_clean": {
+      "n_clean_galaxies": 1452,
+      "union_spearman_rho": 0.0482,
+      "union_spearman_p": 0.06616,
+      "union_pearson_r": -0.0122,
+      "union_pearson_p": 0.6423,
+      "pool_spearman_rho": -0.0339,
+      "pool_spearman_p": 0.1962,
+      "pool_pearson_r": -0.0447,
+      "pool_pearson_p": 0.08843
+    },
+    "highest_gsds_pool": [
+      {
+        "row_index": 33758,
+        "galaxy_id": "TNG50-1_s099_id630396",
+        "gsds_pool": 1.0442324649298598,
+        "gsds_union": 1.1995557201036653,
+        "sersic_n_g": 0.7845692,
+        "sersic_n_i": 0.9852128,
+        "abs_delta_n": 0.20064360000000003,
+        "clean_sersic": true
+      },
+      {
+        "row_index": 10966,
+        "galaxy_id": "TNG50-1_s099_id569877",
+        "gsds_pool": 1.0396579826319305,
+        "gsds_union": 1.2098498498498498,
+        "sersic_n_g": 0.6858274,
+        "sersic_n_i": 1.3517783,
+        "abs_delta_n": 0.6659509000000001,
+        "clean_sersic": true
+      },
+      {
+        "row_index": 29581,
+        "galaxy_id": "TNG100-1_s095_id558640",
+        "gsds_pool": 1.0374669338677354,
+        "gsds_union": 1.2122522522522523,
+        "sersic_n_g": 0.8032114,
+        "sersic_n_i": 1.2133185,
+        "abs_delta_n": 0.41010709999999995,
+        "clean_sersic": true
+      },
+      {
+        "row_index": 37520,
+        "galaxy_id": "Illustris-1_s135_id546227",
+        "gsds_pool": 1.0311609886439546,
+        "gsds_union": 1.182942942942943,
+        "sersic_n_g": 0.78157955,
+        "sersic_n_i": 0.8341498,
+        "abs_delta_n": 0.05257025000000004,
+        "clean_sersic": true
+      },
+      {
+        "row_index": 1727,
+        "galaxy_id": "Illustris-1_s135_id403458",
+        "gsds_pool": 1.0290661322645291,
+        "gsds_union": 1.2064864864864864,
+        "sersic_n_g": 0.6511122,
+        "sersic_n_i": 0.714147,
+        "abs_delta_n": 0.06303479999999995,
+        "clean_sersic": true
+      }
+    ],
+    "lowest_gsds_pool": [
+      {
+        "row_index": 18476,
+        "galaxy_id": "TNG100-1_s099_id417793",
+        "gsds_pool": 0.4122484969939881,
+        "gsds_union": 1.1445134575569358,
+        "sersic_n_g": 4.8486614,
+        "sersic_n_i": 4.265456,
+        "abs_delta_n": 0.5832053999999998,
+        "clean_sersic": true
+      },
+      {
+        "row_index": 21559,
+        "galaxy_id": "TNG100-1_s099_id41708",
+        "gsds_pool": 0.41922778891115575,
+        "gsds_union": 1.193810248604769,
+        "sersic_n_g": 3.4470584,
+        "sersic_n_i": 3.3588817,
+        "abs_delta_n": 0.0881767,
+        "clean_sersic": true
+      },
+      {
+        "row_index": 40356,
+        "galaxy_id": "TNG100-1_s095_id273079",
+        "gsds_pool": 0.4192384769539079,
+        "gsds_union": 1.2247590055809234,
+        "sersic_n_g": 1.4327058,
+        "sersic_n_i": 1.4896032,
+        "abs_delta_n": 0.05689739999999999,
+        "clean_sersic": true
+      },
+      {
+        "row_index": 38840,
+        "galaxy_id": "TNG100-1_s095_id177082",
+        "gsds_pool": 0.4241855439419626,
+        "gsds_union": 1.2354134956874683,
+        "sersic_n_g": 3.5160825,
+        "sersic_n_i": 3.4837072,
+        "abs_delta_n": 0.032375299999999996,
+        "clean_sersic": true
+      },
+      {
+        "row_index": 23067,
+        "galaxy_id": "TNG100-1_s099_id398282",
+        "gsds_pool": 0.42544822979291924,
+        "gsds_union": 1.1626714910297,
+        "sersic_n_g": 3.793015,
+        "sersic_n_i": 3.8279161,
+        "abs_delta_n": 0.03490109999999991,
+        "clean_sersic": true
+      }
+    ]
+  },
+  "plots": {
+    "gsds_distributions_and_tau_matrix": "outputs/figures/mod07_gsds_distributions_and_tau_matrix.png",
+    "high_vs_low_disagreement_galaxies": "outputs/figures/mod07_high_vs_low_disagreement_galaxies.png",
+    "gsds_vs_sersic_diff": "outputs/figures/mod07_gsds_vs_sersic_diff.png"
+  }
+}

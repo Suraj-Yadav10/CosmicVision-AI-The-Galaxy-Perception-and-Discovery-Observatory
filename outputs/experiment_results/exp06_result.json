@@ -1,0 +1,96 @@
+{
+  "experiment_id": "exp06",
+  "title": "Feature Fusion & Multi-Representation Consistency",
+  "research_question": "Does combining Colour, HOG, and CNN similarities improve cross-method consistency and structural S\u00e9rsic alignment?",
+  "hypothesis": "Equal-weight 3-way fusion achieves the highest average rank consensus across base methods and equals or improves alignment with |\u0394log10(n_i)|.",
+  "methodology": "Evaluated 3 single methods, 3 pairwise fusions, and 1 equal-weight 3-way fusion on 500 clean galaxies. Measured mean Kendall tau-b against all 3 base rankings and Spearman correlation with |\u0394log10(n_i)|.",
+  "variables": {
+    "independent": "Feature combination weights",
+    "dependent": "Mean Kendall tau-b consensus, Spearman \u03c1 vs |\u0394log10(n_i)|"
+  },
+  "results": {
+    "table": [
+      {
+        "representation": "Colour only",
+        "mean_tau_vs_all_3": 0.5534,
+        "tau_vs_colour": 1.0,
+        "tau_vs_hog": 0.3072,
+        "tau_vs_cnn": 0.353,
+        "spearman_vs_dlog_ni": -0.1193,
+        "dlog_ni_ci_low": -0.1377,
+        "dlog_ni_ci_high": -0.0985
+      },
+      {
+        "representation": "HOG only",
+        "mean_tau_vs_all_3": 0.5332,
+        "tau_vs_colour": 0.3072,
+        "tau_vs_hog": 1.0,
+        "tau_vs_cnn": 0.2924,
+        "spearman_vs_dlog_ni": -0.0978,
+        "dlog_ni_ci_low": -0.1175,
+        "dlog_ni_ci_high": -0.0787
+      },
+      {
+        "representation": "CNN only",
+        "mean_tau_vs_all_3": 0.5485,
+        "tau_vs_colour": 0.353,
+        "tau_vs_hog": 0.2924,
+        "tau_vs_cnn": 1.0,
+        "spearman_vs_dlog_ni": -0.1158,
+        "dlog_ni_ci_low": -0.1331,
+        "dlog_ni_ci_high": -0.0967
+      },
+      {
+        "representation": "Colour + HOG",
+        "mean_tau_vs_all_3": 0.5638,
+        "tau_vs_colour": 0.7719,
+        "tau_vs_hog": 0.5353,
+        "tau_vs_cnn": 0.3842,
+        "spearman_vs_dlog_ni": -0.1245,
+        "dlog_ni_ci_low": -0.1455,
+        "dlog_ni_ci_high": -0.1058
+      },
+      {
+        "representation": "Colour + CNN",
+        "mean_tau_vs_all_3": 0.5673,
+        "tau_vs_colour": 0.6982,
+        "tau_vs_hog": 0.3491,
+        "tau_vs_cnn": 0.6548,
+        "spearman_vs_dlog_ni": -0.1245,
+        "dlog_ni_ci_low": -0.1433,
+        "dlog_ni_ci_high": -0.1031
+      },
+      {
+        "representation": "HOG + CNN",
+        "mean_tau_vs_all_3": 0.5633,
+        "tau_vs_colour": 0.3974,
+        "tau_vs_hog": 0.5423,
+        "tau_vs_cnn": 0.7501,
+        "spearman_vs_dlog_ni": -0.1019,
+        "dlog_ni_ci_low": -0.1203,
+        "dlog_ni_ci_high": -0.0808
+      },
+      {
+        "representation": "Fusion (C+H+CNN)",
+        "mean_tau_vs_all_3": 0.5939,
+        "tau_vs_colour": 0.6662,
+        "tau_vs_hog": 0.4925,
+        "tau_vs_cnn": 0.623,
+        "spearman_vs_dlog_ni": -0.1383,
+        "dlog_ni_ci_low": -0.1579,
+        "dlog_ni_ci_high": -0.1191
+      }
+    ]
+  },
+  "limitations": [
+    "Tested equal weights only; learned/task-tuned weights may shift structural alignment.",
+    "Evaluated on a 500-galaxy clean subset."
+  ],
+  "conclusion": "Highest consensus is achieved by **Fusion (C+H+CNN)** (mean \u03c4_b=0.5939). Strongest structural alignment with |\u0394log10(n_i)| is achieved by **Fusion (C+H+CNN)** (\u03c1=-0.1383, 95% CI [-0.158, -0.119]).",
+  "csv_files": [
+    "outputs/experiment_results/exp06_fusion_comparison.csv"
+  ],
+  "figure_files": [
+    "outputs/figures/exp06_feature_fusion_consistency.png"
+  ]
+}

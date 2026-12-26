@@ -1,0 +1,48 @@
+{
+  "experiment_id": "exp02",
+  "title": "Unsupervised Visual Clusters vs. S\u00e9rsic Measurements",
+  "research_question": "Do K-Means clusters learned purely from visual features exhibit statistically distinct S\u00e9rsic index distributions?",
+  "hypothesis": "At least one visual representation (especially Colour and CNN) yields clusters with significantly different sersic_n_i and sersic_n_g medians.",
+  "methodology": "Reused Module 9 K=6 K-Means assignments (n=3,000 sample, excluding sentinel -99.0 and non-zero flag_sersic_*). Applied Kruskal-Wallis H tests and epsilon-squared effect sizes.",
+  "variables": {
+    "independent": "Visual cluster ID (C0\u2013C5) per method",
+    "dependent": "sersic_n_i, sersic_n_g"
+  },
+  "results": {
+    "colour": {
+      "kruskal_H_n_i": 547.09,
+      "p_n_i": 5.432e-116,
+      "eps_sq_n_i": 0.1862,
+      "kruskal_H_n_g": 752.14,
+      "p_n_g": 2.611e-160,
+      "eps_sq_n_g": 0.2566
+    },
+    "hog": {
+      "kruskal_H_n_i": 293.5,
+      "p_n_i": 2.495e-61,
+      "eps_sq_n_i": 0.0991,
+      "kruskal_H_n_g": 384.08,
+      "p_n_g": 7.979e-81,
+      "eps_sq_n_g": 0.1302
+    },
+    "cnn": {
+      "kruskal_H_n_i": 419.56,
+      "p_n_i": 1.799e-88,
+      "eps_sq_n_i": 0.1424,
+      "kruskal_H_n_g": 601.28,
+      "p_n_g": 1.069e-127,
+      "eps_sq_n_g": 0.2048
+    }
+  },
+  "limitations": [
+    "Evaluated on the n=3,000 clustering sample with fixed K=6.",
+    "Clusters partition a continuous manifold and should not be labelled as discrete Hubble types."
+  ],
+  "conclusion": "All three representations produce clusters with highly significant S\u00e9rsic differences (p \u2264 2.50e-61). Colour achieves the largest effect size (\u03b5\u00b2=0.186), followed by CNN (\u03b5\u00b2=0.142) and HOG (\u03b5\u00b2=0.099), reflecting the strong colour\u2013morphology sequence in galaxy populations.",
+  "csv_files": [
+    "outputs/experiment_results/exp02_cluster_sersic_medians.csv"
+  ],
+  "figure_files": [
+    "outputs/figures/exp02_clusters_vs_sersic.png"
+  ]
+}

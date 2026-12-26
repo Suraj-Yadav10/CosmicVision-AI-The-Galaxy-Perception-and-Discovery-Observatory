@@ -1,0 +1,63 @@
+{
+  "module": "Module 3 - Traditional Colour Feature Extraction",
+  "feature_file": "features/colour/colour_features.npy",
+  "params": {
+    "rgb_bins": 32,
+    "include_hsv": true,
+    "hsv_bins": 16,
+    "bg_threshold": 5,
+    "normalization": "per_channel_prob_then_block_l2_then_joint_l2"
+  },
+  "layout": {
+    "rgb_slice": [
+      0,
+      96
+    ],
+    "r_slice": [
+      0,
+      32
+    ],
+    "g_slice": [
+      32,
+      64
+    ],
+    "b_slice": [
+      64,
+      96
+    ],
+    "hsv_slice": [
+      96,
+      144
+    ],
+    "h_slice": [
+      96,
+      112
+    ],
+    "s_slice": [
+      112,
+      128
+    ],
+    "v_slice": [
+      128,
+      144
+    ]
+  },
+  "batch_size_used": 64,
+  "peak_process_rss_mb": 510.02,
+  "validation": {
+    "shape": [
+      42998,
+      144
+    ],
+    "dtype": "float32",
+    "memory_mb": 23.62,
+    "non_finite_count": 0,
+    "zero_norm_rows": 0,
+    "min_value": 0.0,
+    "max_value": 0.593934,
+    "mean_l2_norm": 1.0,
+    "max_unit_norm_error": 1.8e-07,
+    "unit_norm_ok": true,
+    "sparsity_exact_zero_pct": 11.37
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "experiment_id": "exp01",
+  "title": "Nearest-Neighbour Ranking Comparison (Colour vs. HOG vs. CNN)",
+  "research_question": "How closely do Colour, HOG, and ResNet18 agree on nearest neighbours and global similarity rankings?",
+  "hypothesis": "All three methods agree moderately above random chance globally, with Colour\u2013CNN showing the highest agreement, yet retrieve mostly distinct exact Top-K neighbours.",
+  "methodology": "Queried 250 reproducible random galaxies across K={5,10,20,50} against all 42,998 records and computed Kendall tau-b over a fixed 400-galaxy pool.",
+  "variables": {
+    "independent": "Feature extractor (colour, hog, cnn), K",
+    "dependent": "Top-K overlap, Jaccard, Kendall tau-b"
+  },
+  "results": {
+    "overlap_k10": {
+      "K": 10.0,
+      "overlap_colour_hog": 0.0048,
+      "overlap_colour_cnn": 0.0072,
+      "overlap_hog_cnn": 0.0108,
+      "overlap_all3": 0.0012,
+      "jaccard_colour_hog": 0.0026,
+      "jaccard_colour_cnn": 0.0039,
+      "jaccard_hog_cnn": 0.0057,
+      "random_expected_overlap": 0.000233
+    },
+    "overlap_k50": {
+      "K": 50.0,
+      "overlap_colour_hog": 0.0112,
+      "overlap_colour_cnn": 0.024,
+      "overlap_hog_cnn": 0.0243,
+      "overlap_all3": 0.0025,
+      "jaccard_colour_hog": 0.0058,
+      "jaccard_colour_cnn": 0.0127,
+      "jaccard_hog_cnn": 0.013,
+      "random_expected_overlap": 0.001163
+    },
+    "pool_tau_mean": {
+      "colour_hog": 0.2442,
+      "colour_cnn": 0.3636,
+      "hog_cnn": 0.2616
+    },
+    "pool_gsds_mean": 0.7102
+  },
+  "limitations": [
+    "Evaluated on a 250-query sample for speed.",
+    "Exact Top-K overlap is sensitive to dense neighbourhoods in high dimensions."
+  ],
+  "conclusion": "All three pairs overlap well above random expectation (K=50 random=0.12% vs Colour\u2229CNN=2.40%, HOG\u2229CNN=2.43%, Colour\u2229HOG=1.12%), and global Kendall tau-b is moderately positive (Colour\u2013CNN=0.364, HOG\u2013CNN=0.262, Colour\u2013HOG=0.244), yet >97% of exact Top-50 neighbours differ across representations.",
+  "csv_files": [
+    "outputs/experiment_results/exp01_overlap_by_k.csv"
+  ],
+  "figure_files": [
+    "outputs/figures/exp01_ranking_comparison.png"
+  ]
+}
