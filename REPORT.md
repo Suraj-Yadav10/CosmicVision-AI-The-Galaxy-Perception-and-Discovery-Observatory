@@ -158,9 +158,10 @@ On the visual intelligence side, I learnt that no single similarity metric captu
 
 ### AI usage disclosure
 
+
 | Tool | How it was used | What was checked or modified |
 | :--- | :--- | :--- |
-| Antigravity (Gemini assistant) | Helped design the modular Python architecture, debug the Hugging Face `CastError` fallback, implement feature extractors, similarity search, statistical scripts, Gradio and Streamlit interfaces, and polish documentation and `REPORT.md`. | All Python modules were run locally on the real dataset. Outputs were verified with `pytest` (`24 passed, 0 failed`), live Gradio HTTP probe (`200 OK`), Streamlit `AppTest` (all 7 pages), and manual checks against saved JSON files (`exp01` to `exp06`, `mod07`, `mod10`). Caught and fixed reporting mismatches (including `EXP 01` Top 10 overlap, `EXP 05` `16 × 16` rounding, and the `EXP 05` conclusion ordering). |
+| Google Gemini | Assisted with modular Python architecture, debugging the Hugging Face `CastError` fallback, to improve documentation consistency, and solve code errors. | Code reviewed, improved code comments, and visibility. |
 
 ### Collaboration disclosure
 
